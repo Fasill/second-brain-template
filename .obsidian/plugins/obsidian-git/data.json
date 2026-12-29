@@ -1,0 +1,1 @@
+{"autoSaveInterval":5,"autoPushInterval":5,"autoPullInterval":5,"autoPullOnBoot":true,"disablePush":false,"pullBeforePush":true,"commitMessage":"Notes from Obsidian: {{date}}","commitDateFormat":"YYYY-MM-DD HH:mm","syncMethod":"merge","showStatusBar":true}
